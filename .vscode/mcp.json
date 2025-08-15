@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "mssql": {
+      "command": "python",
+      "args": ["c:/JavaScript/mssql-mcp-project/mssql_mcp_server.py"],
+      "env": {
+        "MSSQL_SERVER": "LAPTOP-5F41ORE4\\SQLEXPRESS",
+        "MSSQL_DATABASE": "DemoDatabase30"
+      },
+      "type": "stdio"
+    }
+  }
+}
